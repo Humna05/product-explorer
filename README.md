@@ -17,7 +17,7 @@ React, React Router, Vite, CSS
 You need Node.js 22.22 or newer.
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/product-explorer.git
+git clone https://github.com/Humna05/product-explorer.git
 cd product-explorer
 npm install
 npm run dev
